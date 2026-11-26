@@ -1,0 +1,11 @@
+{
+  "images": {
+    "index.html": [
+      "assets/images/og-image-v2.jpg",
+      "assets/images/icon-512x512.png",
+      "app_screens/01-events-list.webp",
+      "app_screens/02-create-event.webp",
+      "app_screens/04-countdown-details.webp"
+    ]
+  }
+}

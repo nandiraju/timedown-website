@@ -3,7 +3,9 @@
   "private": true,
   "description": "Static marketing site for TimeDown. Tailwind CSS is precompiled; commit the generated files in assets/css/.",
   "scripts": {
-    "build:css": "node scripts/build-css.mjs"
+    "build": "npm run build:css && npm run build:sitemap",
+    "build:css": "node scripts/build-css.mjs",
+    "build:sitemap": "node scripts/build-sitemap.mjs"
   },
   "devDependencies": {
     "@tailwindcss/cli": "4.3.5",

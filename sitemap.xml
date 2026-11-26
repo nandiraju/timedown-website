@@ -4,8 +4,6 @@
   <url>
     <loc>https://timedown.cend.in/</loc>
     <lastmod>2026-11-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
     <image:image>
       <image:loc>https://timedown.cend.in/assets/images/og-image-v2.jpg</image:loc>
     </image:image>
@@ -23,21 +21,15 @@
     </image:image>
   </url>
   <url>
+    <loc>https://timedown.cend.in/contact.html</loc>
+    <lastmod>2026-11-17</lastmod>
+  </url>
+  <url>
     <loc>https://timedown.cend.in/privacy_policy.html</loc>
     <lastmod>2026-11-17</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://timedown.cend.in/terms_of_service.html</loc>
     <lastmod>2026-11-17</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://timedown.cend.in/contact.html</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
   </url>
 </urlset>
